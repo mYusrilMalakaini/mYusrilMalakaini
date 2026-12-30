@@ -1,100 +1,66 @@
-
 # Muhamad Yusril Malakaini
 
-**Mahasiswa Teknologi Informasi | Web Development & Cybersecurity**
+**Backend Development & Cybersecurity (Blue Team)**  
+Mahasiswa Teknologi Informasi — Telkom University Surabaya
 
-Saya merupakan mahasiswa Teknologi Informasi di Telkom University Surabaya yang memiliki ketertarikan pada pengembangan aplikasi web dan keamanan sistem.
+Saya membangun aplikasi backend menggunakan **Node.js, Express.js, dan PostgreSQL**, serta mendalami keamanan defensif (**SOC & Security Monitoring**). Kombinasi ini saya gunakan untuk memahami cara merancang API yang rapi sekaligus mengamankannya dari sisi infrastruktur dan analisis log.
 
-Saat ini saya sedang memperdalam pengembangan backend menggunakan Node.js, Express.js, dan PostgreSQL. Di bidang cybersecurity, saya pernah melakukan praktik security monitoring, analisis log, serta pemantauan lalu lintas jaringan melalui lingkungan lab menggunakan Wazuh, Suricata, dan Elastic Stack.
-
-Saya terus mengembangkan kemampuan melalui pembelajaran mandiri, praktik langsung, dan proyek-proyek sederhana.
-
----
-
-## Fokus Saat Ini
-
-- Mengembangkan REST API menggunakan Node.js dan Express.js.
-- Mempelajari pengelolaan database relasional dengan PostgreSQL.
-- Menerapkan autentikasi, otorisasi, dan keamanan aplikasi backend.
-- Memperdalam React dan integrasi frontend dengan backend.
-- Melatih kemampuan security monitoring dan analisis log untuk kebutuhan Blue Team.
+Terbuka untuk peluang **magang (internship)** atau proyek kolaborasi di bidang **Backend Development**, **Junior Security Engineer**, dan **SOC Analyst**.
 
 ---
 
-## Teknologi & Tools
+## Proyek Pilihan
 
-### Web Development
+### [Student Management API](https://github.com/mYusrilMalakaini/nama-repo-api)
+REST API untuk manajemen data mahasiswa dengan fokus pada struktur backend yang bersih dan aman.
+- **Database & Arsitektur:** Integrasi PostgreSQL menggunakan `pg`, validasi input pada setiap request, dan *centralized error handling*.
+- **Keamanan API:** Implementasi registrasi/login pengguna, *password hashing* dengan `bcrypt`, autentikasi berbasis **JWT**, serta middleware untuk proteksi endpoint.
+- **Stack:** `Node.js` `Express.js` `PostgreSQL` `JWT` `bcrypt`
 
+### [SOC & Cybersecurity Home Lab](https://github.com/mYusrilMalakaini/nama-repo-homelab)
+Lingkungan lab mandiri untuk mensimulasikan pemantauan keamanan, deteksi intrusi, dan investigasi insiden.
+- **Arsitektur Lab:** Integrasi **Wazuh SIEM**, **Suricata IDS**, dan **Elastic Stack** pada Ubuntu Server untuk pengumpulan log dan visualisasi *alert* terpusat.
+- **Skenario Praktik:** Simulasi serangan jaringan dan web (pemindaian Nmap, *brute-force* Hydra, dan SQLMap) dari Kali Linux, dilanjutkan analisis *alert* serta inspeksi paket menggunakan Wireshark.
+- **Stack:** `Wazuh` `Suricata` `Elastic Stack` `Wireshark` `Ubuntu Server` `Kali Linux`
+
+---
+
+## Pencapaian & Pelatihan
+
+- **Responsible Disclosure:** Menemukan dan melaporkan celah keamanan secara bertanggung jawab dengan sertifikat apresiasi dari **Solo-CSIRT (Pemkot Surakarta)**.
+- **Pelatihan & Kredensial:** ISC2 Candidate, SOC Analyst L1, Network Administrator (Komdigi / Digital Talent Scholarship), dan AWS Cloud Essentials.
+- **Lab & Praktik Berkelanjutan:** Rutin melatih analisis log, *web security*, dan *incident investigation* melalui TryHackMe, LetsDefend, dan PortSwigger Web Security Academy.
+
+---
+
+## Tech Stack & Tools
+
+**Web & Backend**  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,postgres,tailwind" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,js,react,html,css,tailwind" alt="Web and Backend Stack" />
 </p>
 
-### Development Tools
-
+**OS, Scripting & Workflow**  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,windows,python,bash,git,postman,vscode" alt="OS and Development Tools" />
 </p>
 
-### Operating Systems & Scripting
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,kali,python,bash" />
-</p>
-
-### Cybersecurity Tools
-
-- **Wazuh** — Pemantauan keamanan dan analisis alert.
-- **Suricata** — Network Intrusion Detection System (NIDS).
-- **Elastic Stack** — Pengumpulan, pengolahan, dan visualisasi log.
-- **Wireshark** — Analisis lalu lintas jaringan.
-- **Nmap** — Pemindaian jaringan dan identifikasi layanan.
-
----
-
-## Proyek & Praktik
-
-### Student Management API
-
-Proyek pembelajaran backend untuk mengelola data mahasiswa menggunakan Node.js, Express.js, dan PostgreSQL.
-
-**Implementasi:**
-- REST API dengan operasi CRUD.
-- Integrasi PostgreSQL menggunakan `pg`.
-- Validasi data pada request.
-- Penanganan error secara terpusat.
-- Registrasi dan login pengguna.
-- Password hashing menggunakan bcrypt.
-- Autentikasi berbasis JWT.
-- Middleware untuk melindungi endpoint API.
-
-### Cybersecurity Home Lab
-
-Lingkungan lab untuk mempraktikkan pemantauan keamanan dan analisis aktivitas jaringan.
-
-**Tools yang digunakan:**
-- Wazuh untuk security monitoring.
-- Suricata untuk mendeteksi aktivitas jaringan.
-- Elastic Stack untuk pengelolaan dan visualisasi log.
-- Wireshark untuk analisis paket jaringan.
-
----
-
-## Pengembangan Selanjutnya
-
-Saya sedang berfokus memperkuat fondasi backend development sebelum memperdalam kembali bidang cybersecurity, khususnya Blue Team dan Security Operations Center (SOC).
+**Security & Monitoring**  
+`Wazuh SIEM` · `Suricata IDS` · `Elastic Stack` · `Wireshark` · `Nmap`
 
 ---
 
 ## Kontak
 
 <p align="left">
-  <a href="https://github.com/mYusrilMalakaini">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
   <a href="https://www.linkedin.com/in/myusrilmalakaini/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:yusrilmalakainii@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <!-- Opsional: hapus jika belum ingin dipasang -->
+  <a href="https://bugcrowd.com/username-kamu">
+    <img src="https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white" alt="Bugcrowd" />
   </a>
 </p>
