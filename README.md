@@ -37,7 +37,7 @@ Lingkungan lab mandiri untuk mensimulasikan pemantauan keamanan, deteksi intrusi
 
 **Web & Backend**  
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,js,react,html,css,tailwind" alt="Web and Backend Stack" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,js,react,tailwind" alt="Web and Backend Stack" />
 </p>
 
 **OS, Scripting & Workflow**  
